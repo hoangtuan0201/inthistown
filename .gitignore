@@ -27,4 +27,3 @@ stories/_smoke_test/
 .DS_Store
 Thumbs.db
 *.log
-.agents/
