@@ -1,0 +1,13 @@
+{
+  "video": "stories\\ep01_con_so_tren_dau\\final.mp4",
+  "width": 1080,
+  "height": 1920,
+  "fps": "30/1",
+  "duration_s": 106.9,
+  "median_saturation": 0.501,
+  "mean_brightness": 0.522,
+  "black_samples": 0,
+  "loudness_lufs": -70.0,
+  "true_peak_dbfs": -1.5,
+  "first3s_strip": "stories\\ep01_con_so_tren_dau\\qa_first3s_strip.png"
+}

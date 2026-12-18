@@ -1,0 +1,358 @@
+{
+  "places": [
+    { "kind": "ep01_world", "mood": "natural" }
+  ],
+  "moods": [
+    { "t": 0.0, "mood": "natural" },
+    { "t": 59.35, "mood": "warm_interior" },
+    { "t": 65.40, "mood": "night" },
+    { "t": 80.75, "mood": "golden" }
+  ],
+  "cast": [
+    {
+      "id": "hero",
+      "skin": [244, 204, 166],
+      "shirtColor": [218, 52, 48],
+      "pantsColor": [42, 54, 80],
+      "sleeves": true,
+      "capColor": [218, 52, 48],
+      "defaultFace": "neutral"
+    },
+    {
+      "id": "nam",
+      "skin": [238, 196, 158],
+      "shirtColor": [216, 168, 46],
+      "pantsColor": [34, 36, 42],
+      "sleeves": true,
+      "hairColor": [32, 26, 22],
+      "defaultFace": "smug"
+    },
+    {
+      "id": "hung",
+      "skin": [224, 178, 140],
+      "shirtColor": [242, 238, 228],
+      "pantsColor": [66, 56, 48],
+      "sleeves": true,
+      "capColor": [242, 238, 228],
+      "defaultFace": "smile"
+    },
+    {
+      "id": "grandma",
+      "skin": [236, 196, 166],
+      "shirtColor": [154, 122, 168],
+      "pantsColor": [68, 66, 74],
+      "sleeves": true,
+      "hairColor": [224, 224, 230],
+      "hairStyle": "long",
+      "female": true,
+      "defaultFace": "smile"
+    },
+    {
+      "id": "local1",
+      "skin": [232, 188, 150],
+      "shirtColor": [72, 128, 102],
+      "pantsColor": [52, 56, 64],
+      "sleeves": true,
+      "hairColor": [46, 34, 26],
+      "hairStyle": "long",
+      "female": true,
+      "defaultFace": "smile"
+    },
+    {
+      "id": "local2",
+      "skin": [214, 168, 130],
+      "shirtColor": [78, 106, 146],
+      "pantsColor": [46, 50, 58],
+      "sleeves": true,
+      "hairColor": [36, 32, 30],
+      "defaultFace": "bored"
+    },
+    {
+      "id": "local3",
+      "skin": [242, 200, 168],
+      "shirtColor": [182, 118, 74],
+      "pantsColor": [56, 54, 52],
+      "sleeves": true,
+      "hairColor": [64, 44, 30],
+      "defaultFace": "neutral"
+    },
+    {
+      "id": "local4",
+      "skin": [228, 182, 146],
+      "shirtColor": [132, 92, 142],
+      "pantsColor": [48, 48, 56],
+      "sleeves": true,
+      "hairColor": [40, 30, 24],
+      "hairStyle": "long",
+      "female": true,
+      "defaultFace": "neutral"
+    }
+  ],
+  "beats": {
+    "hero": [
+      { "t": 0.0, "anchor": "cafe_front", "face": "neutral", "talking": true },
+      { "t": 4.84, "face": "worried", "pose": "shrug", "talking": false },
+      { "t": 8.70, "anchor": "cafe_far_left", "face": "side_eye", "pose": "none" },
+      { "t": 18.46, "from": 18.46, "to": 20.0, "fromAnchor": "cafe_far_left", "walkTo": "cafe_front", "face": "neutral" },
+      { "t": 20.0, "anchor": "cafe_front", "face": "surprised", "pose": "shrug" },
+      { "t": 22.74, "anchor": "bakery_front", "face": "sad", "pose": "head_down" },
+      { "t": 26.72, "anchor": "bakery_side", "face": "smile", "pose": "none", "lookYaw": 22 },
+      { "t": 31.90, "anchor": "cafe_front", "face": "determined", "pose": "point" },
+      { "t": 36.64, "anchor": "dishes_spot", "face": "determined", "anim": "wave" },
+      { "t": 40.30, "face": "shocked", "anim": "idle", "pose": "hand_mouth" },
+      { "t": 42.78, "anchor": "lotto_front", "face": "happy", "pose": "point" },
+      { "t": 46.20, "face": "worried", "pose": "head_down" },
+      { "t": 48.32, "from": 48.32, "to": 52.0, "fromAnchor": "crosswalk_start", "walkTo": "crosswalk_mid", "face": "smile" },
+      { "t": 52.20, "anchor": "crosswalk_mid", "face": "sad", "pose": "shrug" },
+      { "t": 54.28, "anchor": "cafe_left", "yaw": 145, "face": "sad", "pose": "head_down" },
+      { "t": 59.44, "anchor": "bedroom_desk", "face": "sad", "pose": "head_down" },
+      { "t": 65.50, "anchor": "square_center", "face": "nervous", "pose": "look_up" },
+      { "t": 71.20, "face": "scared", "pose": "hand_mouth" },
+      { "t": 74.38, "face": "blink", "pose": "head_down" },
+      { "t": 78.86, "face": "surprised", "pose": "look_up" },
+      { "t": 80.75, "face": "shocked", "pose": "arms_up" },
+      { "t": 84.18, "face": "happy", "pose": "none", "lookYaw": 20 },
+      { "t": 95.54, "face": "smug", "lookYaw": -25 },
+      { "t": 102.06, "face": "grin", "pose": "point", "lookYaw": 0, "talking": true }
+    ],
+    "nam": [
+      { "t": 0.0, "anchor": "shop_front", "hidden": true },
+      { "t": 8.70, "hidden": false, "anchor": "cafe_front", "face": "smug", "pose": "none" },
+      { "t": 13.30, "face": "grin", "anim": "wave" },
+      { "t": 18.46, "hidden": true },
+      { "t": 54.28, "hidden": false, "anchor": "cafe_front", "face": "laugh", "anim": "laugh" },
+      { "t": 59.44, "hidden": true },
+      { "t": 65.50, "hidden": false, "anchor": "square_nam", "face": "smug", "anim": "idle" },
+      { "t": 80.85, "face": "surprised", "lookYaw": 25 },
+      { "t": 95.54, "face": "shocked", "pose": "shock", "lookYaw": 0 }
+    ],
+    "hung": [
+      { "t": 0.0, "anchor": "bakery_front", "face": "smile", "anim": "idle" },
+      { "t": 22.74, "anchor": "bakery_side", "face": "worried" },
+      { "t": 26.72, "anchor": "bakery_doorstep", "face": "smile", "pose": "head_down" },
+      { "t": 31.90, "anchor": "bakery_front", "face": "smile", "pose": "none" },
+      { "t": 65.50, "anchor": "square_hung", "face": "smile", "anim": "idle" },
+      { "t": 84.18, "from": 84.18, "to": 86.2, "fromAnchor": "square_hung", "walkTo": "cafe_left", "face": "smile" },
+      { "t": 86.20, "anchor": "cafe_left", "yaw": 135, "face": "happy", "pose": "point", "talking": true },
+      { "t": 95.54, "talking": false, "face": "smile", "pose": "none" }
+    ],
+    "grandma": [
+      { "t": 0.0, "hidden": true },
+      { "t": 48.32, "hidden": false, "from": 48.32, "to": 52.0, "pos": [20.4, 0.5, 2.0], "walkTo": [20.4, 0.0, 12.0], "face": "smile" },
+      { "t": 52.20, "pos": [20.4, 0.0, 12.0], "yaw": 160, "face": "happy" },
+      { "t": 54.28, "hidden": true }
+    ],
+    "local1": [
+      { "t": 0.0, "anchor": "cafe_left", "face": "smile", "anim": "idle" },
+      { "t": 8.70, "anchor": "cafe_left", "yaw": 135, "face": "happy", "anim": "cheer" },
+      { "t": 18.46, "anchor": "cafe_left", "face": "side_eye", "anim": "idle" },
+      { "t": 65.50, "anchor": "crowd_1", "face": "surprised", "anim": "idle" },
+      { "t": 80.90, "face": "shocked", "pose": "arms_up" },
+      { "t": 88.76, "face": "happy", "pose": "none", "anim": "cheer" }
+    ],
+    "local2": [
+      { "t": 0.0, "anchor": "cafe_right", "face": "bored", "anim": "idle2" },
+      { "t": 8.70, "anchor": "cafe_right", "yaw": -135, "face": "smile", "anim": "wave" },
+      { "t": 18.46, "anchor": "cafe_right", "face": "side_eye", "anim": "idle" },
+      { "t": 65.50, "anchor": "crowd_2", "face": "nervous", "anim": "idle" },
+      { "t": 80.95, "face": "shocked", "pose": "hand_mouth" },
+      { "t": 88.76, "face": "smile", "pose": "none" }
+    ],
+    "local3": [
+      { "t": 0.0, "anchor": "cafe_far_right", "face": "neutral", "anim": "idle" },
+      { "t": 42.78, "pos": [26.0, 0.5, -6.0], "yaw": -160, "face": "smug" },
+      { "t": 65.50, "anchor": "crowd_3", "face": "surprised" },
+      { "t": 81.00, "face": "shocked", "pose": "arms_up" },
+      { "t": 88.76, "face": "happy", "pose": "none" }
+    ],
+    "local4": [
+      { "t": 0.0, "pos": [-17.5, 0.5, -7.8], "yaw": 155, "face": "neutral", "anim": "idle2" },
+      { "t": 65.50, "anchor": "crowd_4", "face": "worried" },
+      { "t": 81.05, "face": "shocked", "pose": "hand_mouth" },
+      { "t": 88.76, "face": "smile", "pose": "none" }
+    ]
+  },
+  "shots": [
+    {
+      "from": 0.0,
+      "to": 4.84,
+      "why": "Hook S01: hero & locals readable from frame 0 with floating money numbers above heads, pulling back to show town",
+      "stations": [
+        { "t": 0.0, "subject": "hero", "size": "medium", "angleDeg": 12, "height": 5.6, "dist": 10.2, "fov": 56, "lookY": 4.5 },
+        { "t": 4.84, "subject": "hero", "size": "player", "angleDeg": 20, "height": 7.8, "dist": 14.8, "fov": 60, "lookY": 4.4 }
+      ]
+    },
+    {
+      "from": 4.84,
+      "to": 8.70,
+      "why": "S02: push in on Minh's -500 TRIEU red tag and worried shrug",
+      "stations": [
+        { "t": 4.84, "subject": "hero", "size": "mcu", "angleDeg": -10, "height": 5.2, "dist": 9.4, "fov": 46, "lookY": 4.9 },
+        { "t": 8.70, "subject": "hero", "size": "mcu", "angleDeg": -5, "height": 5.0, "dist": 8.4, "fov": 44, "lookY": 4.9 }
+      ]
+    },
+    {
+      "from": 8.70,
+      "to": 18.46,
+      "why": "S03-S04: Anh Nam flexing +10 TY on VIP carpet while locals cheer and bow",
+      "stations": [
+        { "t": 8.70, "subject": "nam", "size": "player", "angleDeg": -18, "height": 7.6, "dist": 13.5, "fov": 58, "lookY": 4.4 },
+        { "t": 13.30, "subject": "nam", "size": "player", "angleDeg": 16, "height": 7.2, "dist": 12.0, "fov": 56, "lookY": 4.4 },
+        { "t": 18.46, "subject": "nam", "size": "player", "angleDeg": 24, "height": 7.8, "dist": 14.2, "fov": 58, "lookY": 4.4 }
+      ]
+    },
+    {
+      "from": 18.46,
+      "to": 22.74,
+      "why": "S05: Minh walks up to Cafe Pho and the metal shutter slams shut in his face",
+      "stations": [
+        { "t": 18.46, "pos": [-3.0, 7.6, 8.5], "look": [-2.5, 4.4, -7.5], "fov": 58 },
+        { "t": 22.74, "pos": [2.2, 7.2, 7.2], "look": [0.0, 4.4, -8.5], "fov": 56 }
+      ]
+    },
+    {
+      "from": 22.74,
+      "to": 26.72,
+      "why": "S06: Bakery pops up bright red HET HANG sign when Minh arrives",
+      "stations": [
+        { "t": 22.74, "pos": [-16.0, 7.4, 7.0], "look": [-21.5, 4.6, -8.5], "fov": 58 },
+        { "t": 26.72, "pos": [-19.5, 6.8, 5.8], "look": [-22.0, 4.6, -9.0], "fov": 54 }
+      ]
+    },
+    {
+      "from": 26.72,
+      "to": 31.90,
+      "why": "S07: Planted detail #1 - Bac Hung secretly leaves a warm baguette loaf on the doorstep",
+      "stations": [
+        { "t": 26.72, "pos": [-14.0, 6.6, 3.8], "look": [-20.5, 3.6, -8.5], "fov": 56 },
+        { "t": 31.90, "pos": [-16.8, 6.2, 2.2], "look": [-21.0, 3.4, -8.8], "fov": 52 }
+      ]
+    },
+    {
+      "from": 31.90,
+      "to": 36.64,
+      "why": "S08: Planted detail #2 - Minh shows grandpa's glowing brass bracelet and vows to change his number",
+      "stations": [
+        { "t": 31.90, "subject": "hero", "size": "medium", "angleDeg": -22, "height": 5.2, "dist": 9.0, "fov": 48, "lookY": 4.2 },
+        { "t": 36.64, "subject": "hero", "size": "medium", "angleDeg": -8, "height": 5.0, "dist": 8.0, "fov": 46, "lookY": 4.2 }
+      ]
+    },
+    {
+      "from": 36.64,
+      "to": 42.78,
+      "why": "S09: Try #1 - towering dish mountain + bubbles, then number drops to -600 TRIEU",
+      "stations": [
+        { "t": 36.64, "pos": [-15.5, 6.8, 3.8], "look": [-12.5, 4.6, -6.4], "fov": 58 },
+        { "t": 40.30, "pos": [-14.2, 6.6, 2.6], "look": [-12.8, 4.8, -6.3], "fov": 54 },
+        { "t": 42.78, "pos": [-13.8, 6.4, 2.2], "look": [-13.2, 5.0, -6.2], "fov": 52 }
+      ]
+    },
+    {
+      "from": 42.78,
+      "to": 48.32,
+      "why": "S10: Try #2 - Minh holds lottery ticket outside VE SO 24H, drops to -700 TRIEU",
+      "stations": [
+        { "t": 42.78, "pos": [18.5, 7.4, 6.8], "look": [23.0, 4.6, -6.0], "fov": 58 },
+        { "t": 48.32, "pos": [21.5, 6.8, 5.2], "look": [22.5, 4.8, -5.8], "fov": 54 }
+      ]
+    },
+    {
+      "from": 48.32,
+      "to": 54.28,
+      "why": "S11: Try #3 - Minh helps grandma carry groceries across crosswalk toward camera, still drops to -900 TRIEU",
+      "stations": [
+        { "t": 48.32, "pos": [15.0, 7.0, 17.5], "look": [19.0, 4.2, 5.0], "fov": 56 },
+        { "t": 54.28, "pos": [15.5, 6.6, 23.0], "look": [19.2, 4.4, 12.0], "fov": 54 }
+      ]
+    },
+    {
+      "from": 54.28,
+      "to": 59.44,
+      "why": "S12: Anh Nam laughs mockingly outside Cafe Pho while Minh hangs his head",
+      "stations": [
+        { "t": 54.28, "pos": [2.0, 7.4, 8.2], "look": [-1.5, 4.4, -5.5], "fov": 58 },
+        { "t": 59.44, "pos": [-1.5, 6.8, 7.2], "look": [-1.2, 4.4, -5.5], "fov": 54 }
+      ]
+    },
+    {
+      "from": 59.44,
+      "to": 65.50,
+      "why": "S13: Place 2 - Warm night bedroom before 18th birthday, SINH NHAT 18 calendar & glowing bracelet",
+      "stations": [
+        { "t": 59.44, "pos": [200.5, 6.4, 8.2], "look": [202.2, 4.5, -4.5], "fov": 56 },
+        { "t": 65.50, "pos": [201.8, 5.6, 5.6], "look": [203.0, 4.6, -4.5], "fov": 50 }
+      ]
+    },
+    {
+      "from": 65.50,
+      "to": 69.32,
+      "why": "S14: Midnight 12:00 - crane down from glowing Clock Tower onto square crowd",
+      "stations": [
+        { "t": 65.50, "pos": [0.0, 26.0, 6.0], "look": [0.0, 27.5, -29.8], "fov": 54 },
+        { "t": 69.32, "pos": [2.5, 11.5, 13.5], "look": [0.0, 5.0, -4.0], "fov": 60 }
+      ]
+    },
+    {
+      "from": 69.32,
+      "to": 74.38,
+      "why": "S15: Minh's number turns blazing red -1 TY in front of the horseshoe crowd",
+      "stations": [
+        { "t": 69.32, "pos": [-3.0, 7.8, 11.5], "look": [0.0, 4.8, -3.5], "fov": 58 },
+        { "t": 74.38, "pos": [-1.2, 6.4, 8.2], "look": [0.0, 5.0, -2.5], "fov": 52 }
+      ]
+    },
+    {
+      "from": 74.38,
+      "to": 78.86,
+      "why": "S16: Minh closes his eyes waiting to be exiled while the whole square goes silent",
+      "stations": [
+        { "t": 74.38, "subject": "hero", "size": "mcu", "angleDeg": 14, "height": 4.8, "dist": 7.5, "fov": 40, "lookY": 4.8 },
+        { "t": 78.86, "subject": "hero", "size": "mcu", "angleDeg": 6, "height": 4.8, "dist": 6.8, "fov": 38, "lookY": 4.8 }
+      ]
+    },
+    {
+      "from": 78.86,
+      "to": 84.18,
+      "why": "S17: CLIMAX TWIST - minus sign shakes, bursts gold, flips to +1 TY lighting up the street!",
+      "stations": [
+        { "t": 78.86, "pos": [0.5, 6.2, 8.8], "look": [0.0, 5.4, -2.0], "fov": 54 },
+        { "t": 81.20, "pos": [2.0, 8.4, 13.2], "look": [0.0, 5.0, -3.0], "fov": 62 },
+        { "t": 84.18, "pos": [4.0, 8.8, 14.5], "look": [0.0, 4.8, -3.5], "fov": 62 }
+      ]
+    },
+    {
+      "from": 84.18,
+      "to": 95.54,
+      "why": "S18-S19: Bac Hung walks forward, smiles and points at grandpa's bracelet revealing the town's debt",
+      "stations": [
+        { "t": 84.18, "pos": [-2.5, 7.2, 9.5], "look": [-1.8, 4.4, -3.5], "fov": 56 },
+        { "t": 89.50, "pos": [-1.2, 6.5, 8.0], "look": [-1.8, 4.5, -3.8], "fov": 52 },
+        { "t": 95.54, "pos": [1.0, 7.0, 9.2], "look": [-1.5, 4.5, -3.5], "fov": 54 }
+      ]
+    },
+    {
+      "from": 95.54,
+      "to": 102.06,
+      "why": "S20: Comic payoff - Anh Nam drops his coffee cup as +10 TY plummets to +100 NGHIN",
+      "stations": [
+        { "t": 95.54, "pos": [6.8, 6.6, 7.8], "look": [4.6, 4.3, -3.5], "fov": 54 },
+        { "t": 98.60, "pos": [6.0, 5.8, 6.2], "look": [4.8, 4.4, -3.5], "fov": 48 },
+        { "t": 102.06, "pos": [5.6, 5.6, 5.8], "look": [4.8, 4.5, -3.5], "fov": 46 }
+      ]
+    },
+    {
+      "from": 102.06,
+      "to": 107.40,
+      "why": "S21: Comment bait ending - Minh grins and points at viewer with glowing +1 TY and cheering town behind",
+      "stations": [
+        { "t": 102.06, "subject": "hero", "size": "medium", "angleDeg": 10, "height": 5.8, "dist": 10.0, "fov": 54, "lookY": 4.8 },
+        { "t": 107.40, "subject": "hero", "size": "player", "angleDeg": 18, "height": 7.6, "dist": 13.5, "fov": 58, "lookY": 4.6 }
+      ]
+    }
+  ],
+  "post": [
+    { "from": 79.40, "to": 80.75, "kind": "shake", "amp": 10 },
+    { "from": 80.70, "to": 81.15, "kind": "flash" },
+    { "from": 80.75, "to": 81.35, "kind": "shake", "amp": 16 }
+  ]
+}

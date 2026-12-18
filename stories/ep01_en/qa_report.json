@@ -1,0 +1,13 @@
+{
+  "video": "stories\\ep01_en\\preview_15s.mp4",
+  "width": 1080,
+  "height": 1920,
+  "fps": "30/1",
+  "duration_s": 15.0,
+  "median_saturation": 0.003,
+  "mean_brightness": 0.993,
+  "black_samples": 0,
+  "loudness_lufs": -16.5,
+  "true_peak_dbfs": -1.4,
+  "first3s_strip": "stories\\ep01_en\\qa_first3s_strip.png"
+}

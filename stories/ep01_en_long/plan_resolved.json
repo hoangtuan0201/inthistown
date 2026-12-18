@@ -1,0 +1,1830 @@
+{
+  "hook": "ep01_en",
+  "caption_max_words": 2,
+  "ep01_times": {
+    "namStart": 12.78,
+    "namEnd": 22.0,
+    "shutterStart": 23.6,
+    "shutterEnd": 26.5,
+    "soldStart": 35.4,
+    "soldEnd": 38.9,
+    "breadStart": 38.9,
+    "breadEnd": 48.4,
+    "bracelet": 54.4,
+    "dishStart": 59.6,
+    "dishEnd": 66.1,
+    "drop600": 64.0,
+    "lottoStart": 66.1,
+    "lottoEnd": 72.35,
+    "drop700": 70.2,
+    "bagStart": 72.35,
+    "bagEnd": 78.5,
+    "drop900": 76.5,
+    "namMockStart": 87.45,
+    "namMockEnd": 96.95,
+    "midnight": 105.1,
+    "drop1b": 111.0,
+    "flip": 128.0,
+    "coffeeDrop": 145.2,
+    "namDrop": 147.2
+  },
+  "places": [
+    {
+      "kind": "pro_world",
+      "mood": "bright_game"
+    }
+  ],
+  "moods": [
+    {
+      "t": 0.0,
+      "mood": "bright_game"
+    },
+    {
+      "t": 26.5,
+      "mood": "warm_interior"
+    },
+    {
+      "t": 34.35,
+      "mood": "bright_game"
+    },
+    {
+      "t": 48.45,
+      "mood": "golden"
+    },
+    {
+      "t": 59.6,
+      "mood": "bright_game"
+    },
+    {
+      "t": 96.95,
+      "mood": "warm_interior"
+    },
+    {
+      "t": 105.1,
+      "mood": "night"
+    },
+    {
+      "t": 128.0,
+      "mood": "golden"
+    },
+    {
+      "t": 150.0,
+      "mood": "bright_game"
+    }
+  ],
+  "cast": [
+    {
+      "id": "hero",
+      "skin": [
+        244,
+        204,
+        166
+      ],
+      "shirtId": 398633584,
+      "pantsId": 398633812,
+      "hatAccessory": "48474313",
+      "hairAccessory": "63690008",
+      "defaultFace": "neutral"
+    },
+    {
+      "id": "nam",
+      "skin": [
+        238,
+        196,
+        158
+      ],
+      "shirtId": 12545549359,
+      "pantsId": 382538503,
+      "hairAccessory": "376524487",
+      "defaultFace": "smug"
+    },
+    {
+      "id": "hung",
+      "skin": [
+        224,
+        178,
+        140
+      ],
+      "shirtId": 398635081,
+      "pantsId": 144076760,
+      "hairAccessory": "63690008",
+      "hairDye": [
+        220,
+        222,
+        228
+      ],
+      "defaultFace": "smile"
+    },
+    {
+      "id": "grandma",
+      "skin": [
+        236,
+        196,
+        166
+      ],
+      "shirtId": 4047886060,
+      "pantsId": 398634487,
+      "hairAccessory": "62724852",
+      "hairDye": [
+        232,
+        232,
+        238
+      ],
+      "female": true,
+      "defaultFace": "smile"
+    },
+    {
+      "id": "guard",
+      "skin": [
+        216,
+        172,
+        136
+      ],
+      "shirtId": 12545549359,
+      "pantsId": 382538503,
+      "hairAccessory": "1772336109",
+      "defaultFace": "angry"
+    },
+    {
+      "id": "local1",
+      "skin": [
+        232,
+        188,
+        150
+      ],
+      "shirtId": 398634295,
+      "pantsId": 398634487,
+      "hairAccessory": "376526888",
+      "female": true,
+      "defaultFace": "smile"
+    },
+    {
+      "id": "local2",
+      "skin": [
+        214,
+        168,
+        130
+      ],
+      "shirtId": 144076358,
+      "pantsId": 398635338,
+      "hairAccessory": "63690008",
+      "defaultFace": "bored"
+    },
+    {
+      "id": "local3",
+      "skin": [
+        242,
+        200,
+        168
+      ],
+      "shirtId": 382538059,
+      "pantsId": 382538503,
+      "hairAccessory": "1772336109",
+      "defaultFace": "neutral"
+    },
+    {
+      "id": "local4",
+      "skin": [
+        228,
+        182,
+        146
+      ],
+      "shirtId": 398635081,
+      "pantsId": 398633812,
+      "hairAccessory": "451220849",
+      "female": true,
+      "defaultFace": "neutral"
+    }
+  ],
+  "beats": {
+    "hero": [
+      {
+        "t": 0.0,
+        "anchor": "cafe_front",
+        "face": "neutral",
+        "talking": true
+      },
+      {
+        "t": 5.9,
+        "face": "worried",
+        "pose": "shrug",
+        "talking": false
+      },
+      {
+        "t": 8.7,
+        "from": 8.7,
+        "to": 12.4,
+        "pos": [
+          0.0,
+          0.5,
+          -2.2
+        ],
+        "walkTo": [
+          -8.5,
+          0.5,
+          -2.2
+        ],
+        "face": "sad"
+      },
+      {
+        "t": 12.75,
+        "anchor": "cafe_far_left",
+        "face": "side_eye",
+        "pose": "none"
+      },
+      {
+        "t": 22.0,
+        "from": 22.0,
+        "to": 23.55,
+        "pos": [
+          -8.5,
+          0.5,
+          -2.4
+        ],
+        "walkTo": [
+          0.0,
+          0.5,
+          -4.8
+        ],
+        "face": "neutral"
+      },
+      {
+        "t": 23.6,
+        "anchor": "cafe_front",
+        "face": "surprised",
+        "pose": "shrug"
+      },
+      {
+        "t": 26.5,
+        "anchor": "school_hero",
+        "face": "sad",
+        "pose": "head_down"
+      },
+      {
+        "t": 29.26,
+        "face": "worried",
+        "pose": "none",
+        "lookYaw": -25
+      },
+      {
+        "t": 34.35,
+        "anchor": "bakery_front",
+        "face": "sad",
+        "pose": "head_down"
+      },
+      {
+        "t": 38.9,
+        "anchor": "bakery_side",
+        "face": "smile",
+        "pose": "none",
+        "lookYaw": 22
+      },
+      {
+        "t": 44.8,
+        "face": "happy",
+        "pose": "none",
+        "lookYaw": 18
+      },
+      {
+        "t": 48.45,
+        "anchor": "park_hero",
+        "face": "sad",
+        "pose": "head_down"
+      },
+      {
+        "t": 54.4,
+        "face": "determined",
+        "pose": "point"
+      },
+      {
+        "t": 59.6,
+        "anchor": "dishes_spot",
+        "face": "determined",
+        "anim": "wave"
+      },
+      {
+        "t": 64.0,
+        "face": "shocked",
+        "anim": "idle",
+        "pose": "hand_mouth"
+      },
+      {
+        "t": 66.1,
+        "anchor": "lotto_front",
+        "face": "happy",
+        "pose": "point"
+      },
+      {
+        "t": 70.2,
+        "face": "worried",
+        "pose": "head_down"
+      },
+      {
+        "t": 72.35,
+        "from": 72.35,
+        "to": 76.2,
+        "fromAnchor": "crosswalk_start",
+        "walkTo": "crosswalk_mid",
+        "face": "smile"
+      },
+      {
+        "t": 76.5,
+        "anchor": "crosswalk_mid",
+        "face": "sad",
+        "pose": "shrug"
+      },
+      {
+        "t": 78.5,
+        "anchor": "bank_hero",
+        "face": "nervous",
+        "pose": "none"
+      },
+      {
+        "t": 82.7,
+        "face": "sad",
+        "pose": "shrug"
+      },
+      {
+        "t": 87.45,
+        "face": "worried",
+        "pose": "head_down",
+        "lookYaw": -28
+      },
+      {
+        "t": 96.95,
+        "anchor": "bedroom_desk",
+        "face": "sad",
+        "pose": "head_down"
+      },
+      {
+        "t": 102.05,
+        "face": "worried",
+        "pose": "head_down"
+      },
+      {
+        "t": 105.1,
+        "anchor": "square_center",
+        "face": "nervous",
+        "pose": "look_up"
+      },
+      {
+        "t": 111.0,
+        "face": "scared",
+        "pose": "hand_mouth"
+      },
+      {
+        "t": 116.85,
+        "face": "blink",
+        "pose": "head_down"
+      },
+      {
+        "t": 122.3,
+        "face": "surprised",
+        "pose": "look_up"
+      },
+      {
+        "t": 128.0,
+        "face": "shocked",
+        "pose": "arms_up"
+      },
+      {
+        "t": 130.45,
+        "face": "happy",
+        "pose": "none",
+        "lookYaw": 22
+      },
+      {
+        "t": 144.05,
+        "face": "smug",
+        "lookYaw": -25
+      },
+      {
+        "t": 150.0,
+        "anchor": "cafe_front",
+        "face": "happy",
+        "pose": "none",
+        "lookYaw": 0
+      },
+      {
+        "t": 153.5,
+        "face": "grin",
+        "pose": "point",
+        "talking": true
+      }
+    ],
+    "nam": [
+      {
+        "t": 0.0,
+        "hidden": true
+      },
+      {
+        "t": 12.75,
+        "hidden": false,
+        "anchor": "cafe_front",
+        "face": "smug",
+        "pose": "none"
+      },
+      {
+        "t": 17.05,
+        "face": "grin",
+        "anim": "wave"
+      },
+      {
+        "t": 22.0,
+        "hidden": true
+      },
+      {
+        "t": 26.5,
+        "hidden": false,
+        "anchor": "school_liam",
+        "face": "smug",
+        "anim": "idle"
+      },
+      {
+        "t": 29.26,
+        "face": "laugh",
+        "anim": "idle",
+        "pose": "point"
+      },
+      {
+        "t": 34.35,
+        "hidden": true
+      },
+      {
+        "t": 87.45,
+        "hidden": false,
+        "anchor": "bank_liam",
+        "face": "laugh",
+        "anim": "idle",
+        "pose": "none"
+      },
+      {
+        "t": 92.75,
+        "face": "smug",
+        "anim": "idle",
+        "pose": "point"
+      },
+      {
+        "t": 96.95,
+        "hidden": true
+      },
+      {
+        "t": 105.1,
+        "hidden": false,
+        "anchor": "square_nam",
+        "face": "smug",
+        "anim": "idle",
+        "pose": "none"
+      },
+      {
+        "t": 128.1,
+        "face": "surprised",
+        "lookYaw": 25
+      },
+      {
+        "t": 144.05,
+        "face": "shocked",
+        "pose": "shock",
+        "lookYaw": 0
+      },
+      {
+        "t": 150.0,
+        "hidden": true
+      }
+    ],
+    "hung": [
+      {
+        "t": 0.0,
+        "anchor": "bakery_front",
+        "face": "smile",
+        "anim": "idle"
+      },
+      {
+        "t": 34.35,
+        "anchor": "bakery_side",
+        "face": "worried"
+      },
+      {
+        "t": 38.9,
+        "anchor": "bakery_doorstep",
+        "face": "smile",
+        "pose": "head_down"
+      },
+      {
+        "t": 44.8,
+        "anchor": "bakery_doorstep",
+        "face": "happy",
+        "pose": "none",
+        "anim": "wave"
+      },
+      {
+        "t": 48.45,
+        "hidden": true
+      },
+      {
+        "t": 105.1,
+        "hidden": false,
+        "anchor": "square_hung",
+        "face": "smile",
+        "anim": "idle"
+      },
+      {
+        "t": 130.45,
+        "from": 130.45,
+        "to": 133.2,
+        "fromAnchor": "square_hung",
+        "walkTo": "cafe_left",
+        "face": "smile"
+      },
+      {
+        "t": 133.2,
+        "anchor": "cafe_left",
+        "yaw": 168,
+        "face": "happy",
+        "pose": "point",
+        "talking": true
+      },
+      {
+        "t": 144.05,
+        "talking": false,
+        "face": "smile",
+        "pose": "none"
+      },
+      {
+        "t": 150.0,
+        "anchor": "cafe_left",
+        "yaw": 145,
+        "face": "happy",
+        "anim": "cheer"
+      }
+    ],
+    "grandma": [
+      {
+        "t": 0.0,
+        "hidden": true
+      },
+      {
+        "t": 72.35,
+        "hidden": false,
+        "from": 72.35,
+        "to": 76.2,
+        "pos": [
+          20.4,
+          0.5,
+          2.0
+        ],
+        "walkTo": [
+          20.4,
+          0.0,
+          12.0
+        ],
+        "face": "smile"
+      },
+      {
+        "t": 76.5,
+        "pos": [
+          20.4,
+          0.0,
+          12.0
+        ],
+        "yaw": 160,
+        "face": "happy"
+      },
+      {
+        "t": 78.5,
+        "hidden": true
+      }
+    ],
+    "guard": [
+      {
+        "t": 0.0,
+        "hidden": true
+      },
+      {
+        "t": 78.5,
+        "hidden": false,
+        "anchor": "bank_guard",
+        "face": "angry",
+        "anim": "idle"
+      },
+      {
+        "t": 82.7,
+        "face": "angry",
+        "pose": "point"
+      },
+      {
+        "t": 87.45,
+        "face": "smug",
+        "pose": "none"
+      },
+      {
+        "t": 96.95,
+        "hidden": true
+      }
+    ],
+    "local1": [
+      {
+        "t": 0.0,
+        "anchor": "cafe_left",
+        "face": "smile",
+        "anim": "idle"
+      },
+      {
+        "t": 8.7,
+        "pos": [
+          -4.2,
+          0.5,
+          -7.8
+        ],
+        "yaw": 165,
+        "face": "side_eye",
+        "anim": "idle"
+      },
+      {
+        "t": 12.75,
+        "anchor": "cafe_left",
+        "yaw": 135,
+        "face": "happy",
+        "anim": "cheer"
+      },
+      {
+        "t": 22.0,
+        "anchor": "cafe_left",
+        "face": "side_eye",
+        "anim": "idle"
+      },
+      {
+        "t": 26.5,
+        "anchor": "school_c1",
+        "face": "side_eye",
+        "anim": "idle"
+      },
+      {
+        "t": 29.26,
+        "face": "laugh",
+        "anim": "laugh"
+      },
+      {
+        "t": 48.45,
+        "anchor": "park_stroll1",
+        "face": "side_eye",
+        "anim": "idle"
+      },
+      {
+        "t": 78.5,
+        "anchor": "bank_crowd1",
+        "face": "surprised",
+        "anim": "idle"
+      },
+      {
+        "t": 87.45,
+        "face": "laugh",
+        "anim": "laugh"
+      },
+      {
+        "t": 105.1,
+        "anchor": "crowd_1",
+        "face": "surprised",
+        "anim": "idle"
+      },
+      {
+        "t": 128.1,
+        "face": "shocked",
+        "pose": "arms_up"
+      },
+      {
+        "t": 136.0,
+        "face": "happy",
+        "pose": "none",
+        "anim": "cheer"
+      },
+      {
+        "t": 150.0,
+        "anchor": "cafe_right",
+        "yaw": -145,
+        "face": "happy",
+        "anim": "cheer"
+      }
+    ],
+    "local2": [
+      {
+        "t": 0.0,
+        "anchor": "cafe_right",
+        "face": "bored",
+        "anim": "idle2"
+      },
+      {
+        "t": 8.7,
+        "anchor": "cafe_right",
+        "face": "side_eye",
+        "anim": "idle"
+      },
+      {
+        "t": 12.75,
+        "anchor": "cafe_right",
+        "yaw": -135,
+        "face": "smile",
+        "anim": "wave"
+      },
+      {
+        "t": 22.0,
+        "anchor": "cafe_right",
+        "face": "side_eye",
+        "anim": "idle"
+      },
+      {
+        "t": 26.5,
+        "anchor": "school_c2",
+        "face": "smug",
+        "anim": "idle"
+      },
+      {
+        "t": 29.26,
+        "face": "laugh",
+        "anim": "laugh"
+      },
+      {
+        "t": 48.45,
+        "anchor": "park_stroll2",
+        "face": "bored",
+        "anim": "idle"
+      },
+      {
+        "t": 78.5,
+        "anchor": "bank_crowd2",
+        "face": "smug",
+        "anim": "idle"
+      },
+      {
+        "t": 87.45,
+        "face": "laugh",
+        "anim": "laugh"
+      },
+      {
+        "t": 105.1,
+        "anchor": "crowd_2",
+        "face": "nervous",
+        "anim": "idle"
+      },
+      {
+        "t": 128.15,
+        "face": "shocked",
+        "pose": "hand_mouth"
+      },
+      {
+        "t": 136.0,
+        "face": "smile",
+        "pose": "none"
+      },
+      {
+        "t": 150.0,
+        "anchor": "cafe_far_left",
+        "yaw": 145,
+        "face": "smile",
+        "anim": "wave"
+      }
+    ],
+    "local3": [
+      {
+        "t": 0.0,
+        "anchor": "cafe_far_right",
+        "face": "neutral",
+        "anim": "idle"
+      },
+      {
+        "t": 66.1,
+        "pos": [
+          28.5,
+          0.5,
+          -6.0
+        ],
+        "yaw": -160,
+        "face": "smug"
+      },
+      {
+        "t": 105.1,
+        "anchor": "crowd_3",
+        "face": "surprised"
+      },
+      {
+        "t": 128.2,
+        "face": "shocked",
+        "pose": "arms_up"
+      },
+      {
+        "t": 136.0,
+        "face": "happy",
+        "pose": "none"
+      },
+      {
+        "t": 150.0,
+        "anchor": "cafe_far_right",
+        "yaw": -145,
+        "face": "happy",
+        "anim": "wave"
+      }
+    ],
+    "local4": [
+      {
+        "t": 0.0,
+        "pos": [
+          -17.5,
+          0.5,
+          -7.8
+        ],
+        "yaw": 155,
+        "face": "neutral",
+        "anim": "idle2"
+      },
+      {
+        "t": 105.1,
+        "anchor": "crowd_4",
+        "face": "worried"
+      },
+      {
+        "t": 128.25,
+        "face": "shocked",
+        "pose": "hand_mouth"
+      },
+      {
+        "t": 136.0,
+        "face": "smile",
+        "pose": "none"
+      }
+    ]
+  },
+  "shots": [
+    {
+      "from": 0.0,
+      "to": 5.9,
+      "why": "S01 Hook: Max & modern Roblox locals with sleek pill counters in lush town",
+      "stations": [
+        {
+          "t": 0.0,
+          "subject": "hero",
+          "size": "medium",
+          "angleDeg": 12,
+          "height": 5.6,
+          "dist": 10.2,
+          "fov": 56,
+          "lookY": 4.5
+        },
+        {
+          "t": 5.9,
+          "subject": "hero",
+          "size": "player",
+          "angleDeg": 22,
+          "height": 7.8,
+          "dist": 14.5,
+          "fov": 60,
+          "lookY": 4.4
+        }
+      ]
+    },
+    {
+      "from": 5.9,
+      "to": 8.7,
+      "why": "S02: punch in on Max's -$500M red pill and worried shrug",
+      "stations": [
+        {
+          "t": 5.9,
+          "subject": "hero",
+          "size": "mcu",
+          "angleDeg": -10,
+          "height": 5.2,
+          "dist": 9.2,
+          "fov": 46,
+          "lookY": 4.9
+        },
+        {
+          "t": 8.7,
+          "subject": "hero",
+          "size": "mcu",
+          "angleDeg": -4,
+          "height": 5.0,
+          "dist": 8.2,
+          "fov": 44,
+          "lookY": 4.9
+        }
+      ]
+    },
+    {
+      "from": 8.7,
+      "to": 12.75,
+      "why": "S03: Max walks down sidewalk while locals give side-eye and stay away",
+      "stations": [
+        {
+          "t": 8.7,
+          "pos": [
+            -1.0,
+            7.6,
+            9.0
+          ],
+          "look": [
+            -2.5,
+            4.4,
+            -5.0
+          ],
+          "fov": 58
+        },
+        {
+          "t": 12.75,
+          "pos": [
+            -6.5,
+            7.4,
+            8.2
+          ],
+          "look": [
+            -7.0,
+            4.4,
+            -5.0
+          ],
+          "fov": 56
+        }
+      ]
+    },
+    {
+      "from": 12.75,
+      "to": 22.0,
+      "why": "S04-S05: Liam flexing +$10B golden aura on VIP carpet while locals cheer",
+      "stations": [
+        {
+          "t": 12.75,
+          "subject": "nam",
+          "size": "player",
+          "angleDeg": -18,
+          "height": 7.6,
+          "dist": 13.5,
+          "fov": 58,
+          "lookY": 4.4
+        },
+        {
+          "t": 17.05,
+          "subject": "nam",
+          "size": "player",
+          "angleDeg": 14,
+          "height": 7.2,
+          "dist": 12.0,
+          "fov": 56,
+          "lookY": 4.4
+        },
+        {
+          "t": 22.0,
+          "subject": "nam",
+          "size": "player",
+          "angleDeg": 24,
+          "height": 7.8,
+          "dist": 14.2,
+          "fov": 58,
+          "lookY": 4.4
+        }
+      ]
+    },
+    {
+      "from": 22.0,
+      "to": 26.5,
+      "why": "S06: Max walks up to the bistro and the metal shutter slams shut",
+      "stations": [
+        {
+          "t": 22.0,
+          "pos": [
+            -3.0,
+            7.6,
+            8.5
+          ],
+          "look": [
+            -2.5,
+            4.4,
+            -7.5
+          ],
+          "fov": 58
+        },
+        {
+          "t": 26.5,
+          "pos": [
+            2.2,
+            7.2,
+            7.2
+          ],
+          "look": [
+            0.0,
+            4.4,
+            -8.5
+          ],
+          "fov": 56
+        }
+      ]
+    },
+    {
+      "from": 26.5,
+      "to": 29.26,
+      "why": "S07 NEW SCENE: High School Classroom — Max isolated with empty desks & chalkboard",
+      "stations": [
+        {
+          "t": 26.5,
+          "pos": [
+            -200.5,
+            6.4,
+            9.6
+          ],
+          "look": [
+            -200.0,
+            4.8,
+            -4.5
+          ],
+          "fov": 60
+        },
+        {
+          "t": 29.26,
+          "pos": [
+            -199.5,
+            6.0,
+            7.8
+          ],
+          "look": [
+            -200.0,
+            4.8,
+            -4.5
+          ],
+          "fov": 56
+        }
+      ]
+    },
+    {
+      "from": 29.26,
+      "to": 34.35,
+      "why": "S08 NEW SCENE: Liam & classmates laughing and whispering in classroom",
+      "stations": [
+        {
+          "t": 29.26,
+          "pos": [
+            -195.2,
+            6.2,
+            10.6
+          ],
+          "look": [
+            -195.2,
+            4.4,
+            -0.5
+          ],
+          "fov": 58
+        },
+        {
+          "t": 34.35,
+          "pos": [
+            -196.4,
+            6.0,
+            11.2
+          ],
+          "look": [
+            -196.0,
+            4.4,
+            -1.2
+          ],
+          "fov": 58
+        }
+      ]
+    },
+    {
+      "from": 34.35,
+      "to": 38.9,
+      "why": "S09: Corner Patisserie bakery flips SOLD OUT sign on Max",
+      "stations": [
+        {
+          "t": 34.35,
+          "pos": [
+            -18.0,
+            7.4,
+            7.0
+          ],
+          "look": [
+            -23.5,
+            4.8,
+            -8.5
+          ],
+          "fov": 58
+        },
+        {
+          "t": 38.9,
+          "pos": [
+            -21.5,
+            6.8,
+            5.8
+          ],
+          "look": [
+            -24.0,
+            4.8,
+            -9.0
+          ],
+          "fov": 54
+        }
+      ]
+    },
+    {
+      "from": 38.9,
+      "to": 48.45,
+      "why": "S10-S11: Uncle Ben secretly leaves warm bread and gives a quiet nod",
+      "stations": [
+        {
+          "t": 38.9,
+          "pos": [
+            -16.0,
+            6.6,
+            3.8
+          ],
+          "look": [
+            -22.5,
+            3.6,
+            -8.5
+          ],
+          "fov": 56
+        },
+        {
+          "t": 44.8,
+          "pos": [
+            -18.5,
+            6.2,
+            2.4
+          ],
+          "look": [
+            -23.0,
+            3.6,
+            -8.8
+          ],
+          "fov": 52
+        },
+        {
+          "t": 48.45,
+          "pos": [
+            -19.5,
+            6.0,
+            1.8
+          ],
+          "look": [
+            -23.2,
+            3.8,
+            -9.2
+          ],
+          "fov": 50
+        }
+      ]
+    },
+    {
+      "from": 48.45,
+      "to": 54.4,
+      "why": "S12 NEW SCENE: Golden afternoon at Town Park fountain & grandpa's memorial bench",
+      "stations": [
+        {
+          "t": 48.45,
+          "pos": [
+            -3.2,
+            7.8,
+            150.5
+          ],
+          "look": [
+            -2.2,
+            4.4,
+            132.0
+          ],
+          "fov": 58
+        },
+        {
+          "t": 54.4,
+          "pos": [
+            -1.8,
+            6.6,
+            146.5
+          ],
+          "look": [
+            -1.5,
+            4.4,
+            132.5
+          ],
+          "fov": 56
+        }
+      ]
+    },
+    {
+      "from": 54.4,
+      "to": 59.6,
+      "why": "S13: Max twists grandpa's glowing brass bracelet and swears to prove town wrong",
+      "stations": [
+        {
+          "t": 54.4,
+          "subject": "hero",
+          "size": "medium",
+          "angleDeg": -18,
+          "height": 5.2,
+          "dist": 9.2,
+          "fov": 48,
+          "lookY": 4.2
+        },
+        {
+          "t": 59.6,
+          "subject": "hero",
+          "size": "medium",
+          "angleDeg": -6,
+          "height": 5.0,
+          "dist": 8.0,
+          "fov": 46,
+          "lookY": 4.2
+        }
+      ]
+    },
+    {
+      "from": 59.6,
+      "to": 66.1,
+      "why": "S14: Try #1 - dish mountain & bubbles, drops to -$600M",
+      "stations": [
+        {
+          "t": 59.6,
+          "pos": [
+            -16.0,
+            6.8,
+            3.8
+          ],
+          "look": [
+            -12.8,
+            4.6,
+            -6.4
+          ],
+          "fov": 58
+        },
+        {
+          "t": 64.0,
+          "pos": [
+            -14.6,
+            6.6,
+            2.6
+          ],
+          "look": [
+            -13.2,
+            4.8,
+            -6.3
+          ],
+          "fov": 54
+        },
+        {
+          "t": 66.1,
+          "pos": [
+            -14.0,
+            6.4,
+            2.2
+          ],
+          "look": [
+            -13.6,
+            5.0,
+            -6.2
+          ],
+          "fov": 52
+        }
+      ]
+    },
+    {
+      "from": 66.1,
+      "to": 72.35,
+      "why": "S15: Try #2 - lottery ticket outside modern glass plaza, drops to -$700M",
+      "stations": [
+        {
+          "t": 66.1,
+          "pos": [
+            21.5,
+            7.4,
+            6.8
+          ],
+          "look": [
+            26.0,
+            4.6,
+            -6.0
+          ],
+          "fov": 58
+        },
+        {
+          "t": 72.35,
+          "pos": [
+            24.5,
+            6.8,
+            5.2
+          ],
+          "look": [
+            25.5,
+            4.8,
+            -5.8
+          ],
+          "fov": 54
+        }
+      ]
+    },
+    {
+      "from": 72.35,
+      "to": 78.5,
+      "why": "S16: Try #3 - helping grandma across crosswalk, crashes to -$900M",
+      "stations": [
+        {
+          "t": 72.35,
+          "pos": [
+            15.0,
+            7.0,
+            17.5
+          ],
+          "look": [
+            19.0,
+            4.2,
+            5.0
+          ],
+          "fov": 56
+        },
+        {
+          "t": 78.5,
+          "pos": [
+            15.5,
+            6.6,
+            23.0
+          ],
+          "look": [
+            19.2,
+            4.4,
+            12.0
+          ],
+          "fov": 54
+        }
+      ]
+    },
+    {
+      "from": 78.5,
+      "to": 87.45,
+      "why": "S17-S18 NEW SCENE: Town Bank marble columns & velvet rope — security guard turns Max away",
+      "stations": [
+        {
+          "t": 78.5,
+          "pos": [
+            196.5,
+            8.6,
+            150.0
+          ],
+          "look": [
+            199.5,
+            6.8,
+            128.5
+          ],
+          "fov": 60
+        },
+        {
+          "t": 82.7,
+          "pos": [
+            197.5,
+            7.2,
+            144.0
+          ],
+          "look": [
+            199.2,
+            5.2,
+            129.8
+          ],
+          "fov": 56
+        },
+        {
+          "t": 87.45,
+          "pos": [
+            198.5,
+            7.0,
+            143.0
+          ],
+          "look": [
+            199.5,
+            5.0,
+            130.0
+          ],
+          "fov": 56
+        }
+      ]
+    },
+    {
+      "from": 87.45,
+      "to": 96.95,
+      "why": "S19-S20 NEW SCENE: Liam walks out of Town Bank sipping latte and mocks Max in front of crowd",
+      "stations": [
+        {
+          "t": 87.45,
+          "pos": [
+            200.8,
+            7.4,
+            147.0
+          ],
+          "look": [
+            200.5,
+            4.8,
+            130.8
+          ],
+          "fov": 60
+        },
+        {
+          "t": 92.75,
+          "pos": [
+            200.6,
+            7.0,
+            145.5
+          ],
+          "look": [
+            200.5,
+            4.8,
+            130.8
+          ],
+          "fov": 58
+        },
+        {
+          "t": 96.95,
+          "pos": [
+            200.4,
+            6.8,
+            144.5
+          ],
+          "look": [
+            200.5,
+            4.8,
+            130.8
+          ],
+          "fov": 56
+        }
+      ]
+    },
+    {
+      "from": 96.95,
+      "to": 105.1,
+      "why": "S21-S22: Dark cozy bedroom night before 18th birthday with glowing bracelet",
+      "stations": [
+        {
+          "t": 96.95,
+          "pos": [
+            200.5,
+            6.4,
+            8.2
+          ],
+          "look": [
+            202.2,
+            4.5,
+            -4.5
+          ],
+          "fov": 56
+        },
+        {
+          "t": 102.05,
+          "pos": [
+            201.5,
+            5.8,
+            6.2
+          ],
+          "look": [
+            202.8,
+            4.6,
+            -4.5
+          ],
+          "fov": 52
+        },
+        {
+          "t": 105.1,
+          "pos": [
+            202.0,
+            5.4,
+            5.2
+          ],
+          "look": [
+            203.0,
+            4.6,
+            -4.5
+          ],
+          "fov": 48
+        }
+      ]
+    },
+    {
+      "from": 105.1,
+      "to": 108.05,
+      "why": "S23: Giant Town Clock Tower strikes 12:00 midnight",
+      "stations": [
+        {
+          "t": 105.1,
+          "pos": [
+            0.0,
+            34.5,
+            2.0
+          ],
+          "look": [
+            0.0,
+            35.2,
+            -34.0
+          ],
+          "fov": 48
+        },
+        {
+          "t": 106.7,
+          "pos": [
+            0.0,
+            34.5,
+            -4.0
+          ],
+          "look": [
+            0.0,
+            35.2,
+            -34.0
+          ],
+          "fov": 46
+        },
+        {
+          "t": 108.05,
+          "pos": [
+            2.5,
+            13.0,
+            14.0
+          ],
+          "look": [
+            0.0,
+            5.2,
+            -4.0
+          ],
+          "fov": 60
+        }
+      ]
+    },
+    {
+      "from": 108.05,
+      "to": 116.85,
+      "why": "S24-S25: Crowd pours onto street as Max's red aura blazes -$1B",
+      "stations": [
+        {
+          "t": 108.05,
+          "pos": [
+            -3.5,
+            7.8,
+            12.0
+          ],
+          "look": [
+            0.0,
+            4.8,
+            -3.5
+          ],
+          "fov": 58
+        },
+        {
+          "t": 112.85,
+          "pos": [
+            2.5,
+            7.4,
+            11.2
+          ],
+          "look": [
+            0.0,
+            4.8,
+            -3.2
+          ],
+          "fov": 56
+        },
+        {
+          "t": 116.85,
+          "pos": [
+            -1.2,
+            6.4,
+            8.4
+          ],
+          "look": [
+            0.0,
+            5.0,
+            -2.5
+          ],
+          "fov": 52
+        }
+      ]
+    },
+    {
+      "from": 116.85,
+      "to": 122.3,
+      "why": "S26: Max squeezes eyes shut as the entire street goes dead silent",
+      "stations": [
+        {
+          "t": 116.85,
+          "subject": "hero",
+          "size": "mcu",
+          "angleDeg": 14,
+          "height": 5.0,
+          "dist": 8.4,
+          "fov": 44,
+          "lookY": 4.9
+        },
+        {
+          "t": 122.3,
+          "subject": "hero",
+          "size": "mcu",
+          "angleDeg": 6,
+          "height": 4.9,
+          "dist": 7.6,
+          "fov": 42,
+          "lookY": 4.9
+        }
+      ]
+    },
+    {
+      "from": 122.3,
+      "to": 130.45,
+      "why": "S27-S28 CLIMAX: Blinding crack, -$1B shakes, bursts in gold cubes, flips to radiant +$1B!",
+      "stations": [
+        {
+          "t": 122.3,
+          "pos": [
+            0.5,
+            6.2,
+            8.8
+          ],
+          "look": [
+            0.0,
+            5.4,
+            -2.5
+          ],
+          "fov": 54
+        },
+        {
+          "t": 128.0,
+          "pos": [
+            1.8,
+            8.2,
+            13.0
+          ],
+          "look": [
+            0.0,
+            5.0,
+            -3.0
+          ],
+          "fov": 60
+        },
+        {
+          "t": 130.45,
+          "pos": [
+            4.0,
+            8.8,
+            14.5
+          ],
+          "look": [
+            0.0,
+            4.8,
+            -3.5
+          ],
+          "fov": 62
+        }
+      ]
+    },
+    {
+      "from": 130.45,
+      "to": 144.05,
+      "why": "S29-S31: Uncle Ben walks forward smiling and reveals the town owes Max's grandpa",
+      "stations": [
+        {
+          "t": 130.45,
+          "pos": [
+            -2.8,
+            7.4,
+            10.0
+          ],
+          "look": [
+            -1.8,
+            4.4,
+            -3.5
+          ],
+          "fov": 56
+        },
+        {
+          "t": 136.0,
+          "pos": [
+            -1.2,
+            6.5,
+            8.0
+          ],
+          "look": [
+            -1.8,
+            4.5,
+            -3.8
+          ],
+          "fov": 52
+        },
+        {
+          "t": 144.05,
+          "pos": [
+            1.2,
+            7.0,
+            9.4
+          ],
+          "look": [
+            -1.5,
+            4.5,
+            -3.5
+          ],
+          "fov": 54
+        }
+      ]
+    },
+    {
+      "from": 144.05,
+      "to": 150.0,
+      "why": "S32: Comic payoff - Liam drops his coffee as +$10B crashes to +$100",
+      "stations": [
+        {
+          "t": 144.05,
+          "pos": [
+            6.8,
+            6.6,
+            7.8
+          ],
+          "look": [
+            4.6,
+            4.3,
+            -3.5
+          ],
+          "fov": 54
+        },
+        {
+          "t": 147.2,
+          "pos": [
+            6.0,
+            5.8,
+            6.2
+          ],
+          "look": [
+            4.8,
+            4.4,
+            -3.5
+          ],
+          "fov": 48
+        },
+        {
+          "t": 150.0,
+          "pos": [
+            5.6,
+            5.6,
+            5.8
+          ],
+          "look": [
+            4.8,
+            4.5,
+            -3.5
+          ],
+          "fov": 46
+        }
+      ]
+    },
+    {
+      "from": 150.0,
+      "to": 157.3,
+      "why": "S33-S34: Bright next morning celebration & comment-bait outro",
+      "stations": [
+        {
+          "t": 150.0,
+          "subject": "hero",
+          "size": "player",
+          "angleDeg": -16,
+          "height": 7.6,
+          "dist": 13.5,
+          "fov": 58,
+          "lookY": 4.6
+        },
+        {
+          "t": 153.5,
+          "subject": "hero",
+          "size": "medium",
+          "angleDeg": 8,
+          "height": 5.8,
+          "dist": 10.0,
+          "fov": 54,
+          "lookY": 4.8
+        },
+        {
+          "t": 157.3,
+          "subject": "hero",
+          "size": "player",
+          "angleDeg": 18,
+          "height": 7.6,
+          "dist": 13.5,
+          "fov": 58,
+          "lookY": 4.6
+        }
+      ]
+    }
+  ],
+  "post": [
+    {
+      "from": 126.2,
+      "to": 128.0,
+      "kind": "shake",
+      "amp": 10
+    },
+    {
+      "from": 127.95,
+      "to": 128.45,
+      "kind": "flash"
+    },
+    {
+      "from": 128.0,
+      "to": 128.7,
+      "kind": "shake",
+      "amp": 16
+    }
+  ],
+  "duration": 157.25
+}

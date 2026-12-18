@@ -1,0 +1,30 @@
+# Python & virtual environment
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Large binary models (download via README instructions)
+assets/kokoro/
+
+# Generated image assets (regenerate via python tools/faces.py)
+assets/faces/*.png
+!assets/faces/_face_sheet.png
+assets/kits_preview.png
+assets/colour_looks_sheet.png
+
+# Heavy video/audio outputs & temporary render frames
+stories/*/frames/
+stories/*/_qa_frames/
+stories/*/*.mp4
+stories/*/*.wav
+stories/*/*.mp3
+stories/*/stills_sheet.png
+stories/*/qa_first3s_strip.png
+stories/_smoke_test/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.log
+.agents/
